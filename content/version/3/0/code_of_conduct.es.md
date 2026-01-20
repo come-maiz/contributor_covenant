@@ -1,99 +1,98 @@
 +++
-title = "Acuerdo de Colaboradores 3"
+title = "Código de Conducta para Colaboradores (Contributor Covenant v3.0)"
 version = "3.0"
-aliases = ["/version/3/0"]
-reportingPlaceholder = "[NOTA: describa la forma de reportar aquí.]"
-enforcementPlaceholder = "[NOTA: Los remedios y reparaciones señalados abajo son sugerencias basadas en buenas prácticas en la aplicación de códigos de conducta. Si su comunidad ha establecido su propio proceso de aplicación, asegúrese de editar esta sección para describir sus propias políticas.]"
+aliases = ["/version/3/0/es"]
+reportingPlaceholder = "[NOTA: Describe aquí el método para enviar reportes.]"
+enforcementPlaceholder = "[NOTA: Las medidas de aplicación y reparación que se describen a continuación son sugerencias basadas en buenas prácticas. Si tu comunidad tiene un proceso de aplicación propio, asegúrate de editar esta sección para describir tus políticas.]"
 +++
 
-# Código de Conducta del Acuerdo de Colaboradores 3.0
+# Código de Conducta para Colaboradores (Contributor Covenant v3.0)
 
 ## Nuestro compromiso
 
-Nos comprometemos a hacer que nuestra comunidad sea acogedora, segura y equitativa para todas.
+Nos comprometemos a que nuestra comunidad sea un espacio acogedor, seguro y equitativo para todas las personas.
 
-Estamos comprometides a fomentar un ambiente que respete y promueva la dignidad, los derechos y las contribuciones de todas las personas, sin distinción de características incluyendo raza, origen étnico, casta, color, edad, características físicas, neurodiversidad, discapacidad, sexo y género, identidad o expresión de género, orientación sexual, idioma, filosofía o religión, nacionalidad u origen social, condición socioeconómica, nivel de educación, u otra condición. Extendemos los mismos privilegios de participación para quienes participan con buena fe y conforme con este Acuerdo.  
+Estamos comprometidos con fomentar un entorno que respete y promueva la dignidad, los derechos y las contribuciones de cada individuo, sin distinción de características como raza, etnia, casta, color, edad, características físicas, neurodiversidad, discapacidad, sexo o género, identidad o expresión de género, orientación sexual, idioma, filosofía o religión, origen nacional o social, posición socioeconómica, nivel de educación u otra condición.
 
+Los mismos privilegios de participación se extienden a toda persona que participe de buena fe y de acuerdo con este Pacto.
 
-## Comportamientos reforzados
+## Comportamientos que promovemos
 
-Al aceptar diferencias en las normas sociales, todes nos esforzamos por cumplir las expectativas de comportamiento positivo de nuestra comunidad. También entendemos que nuestras palabras y acciones pueden ser interpretadas de forma diferente a nuestra intención basada en cultura, ambiente o idioma nativo.
+Si bien reconocemos las diferencias en las normas sociales, nos esforzamos por cumplir con las expectativas de comportamiento positivo de nuestra comunidad. Entendemos también que nuestras palabras y acciones pueden ser interpretadas de manera diferente a nuestra intención, dependiendo de la cultura, los antecedentes o el idioma nativo.
 
-Con estas consideraciones en mente, acordamos comportarnos de forma consciente hacia le otre y actuar en formas que centren nuestro valores compartidos, incluyendo:
+Con esto en mente, acordamos comportarnos con consideración mutua y actuar de formas que centren nuestros valores compartidos, incluyendo:
 
-1. Respetar el **propósito de nuestra comunidad**, nuestras actividades, y nuestras formas de reunión.
-2. Interactuar de forma **amable y honesta** con otres.
-3. Respetar **diferentes puntos de vista** y experiencias.
-4. **Asumir responsabilidad** por nuestras acciones y contribuciones.
-5. Ofrecer y aceptar **comentarios constructivos** con gentileza.
-6. Comprometernos a **reparar el daño** cuando ocurra.
-7. Comportarnos de otras formas que promuevan y sostengan el **bienestar de nuestra comunidad**.
-
+1.  Respetar el **propósito de nuestra comunidad**, nuestras actividades y nuestras formas de reunirnos.
+2.  Interactuar de forma **amable y honesta**.
+3.  Respetar **diferentes puntos de vista** y experiencias.
+4.  **Asumir la responsabilidad** por nuestras acciones y contribuciones.
+5.  Dar y recibir **retroalimentación constructiva** con respeto.
+6.  Comprometernos a **reparar el daño** cuando ocurra.
+7.  Comportarnos de otras maneras que promuevan y sostengan el **bienestar de nuestra comunidad**.
 
 ## Comportamientos restringidos
 
-Acordamos restringir los siguientes comportamientos en nuestra comunidad. Casos, amenazas y la promoción de estos comportamientos son violaciones a este Código de Conducta.
+Acordamos restringir los siguientes comportamientos en nuestra comunidad. Los casos, las amenazas y la promoción de estos comportamientos son violaciones de este Código de Conducta.
 
-1. **Acoso.** Violar los limites explícitamente expresados, o actuar con atención personal innecesaria después de claras solicitudes de detenerse.
-2. **Ataques personales.** Hacer comentarios insultantes, degradantes o peyorativos dirigidos a una persona integrante de la comunidad o a un grupo de personas.
-3. **Estereotipado o discriminación.** Caracterizar la personalidad o el comportamiento de cualquiera con base en rasgos o identidades inmutables.
-4. **Sexualización.** Comportarse de forma que por lo general sería considerada de una intimidad inapropiada en el contexto o propósito de la comunidad.
-5. **Violación de confidencialidad**. Compartir o actuar sobre los datos personales o información privada sin su consentimiento.
-6. **Poner en peligro.** Causar, motivar o amenazar con violencia u otro tipo de daño hacia una persona o grupo.
-7. Comportarse de otras formas que **amenacen el bienestar** de nuestra comunidad.
+1.  **Acoso.** Violar límites explícitamente expresados o mantener una atención personal innecesaria después de una solicitud clara para detenerse.
+2.  **Ataques personales.** Realizar comentarios insultantes, degradantes o peyorativos dirigidos a una persona integrante de la comunidad o a un grupo de personas.
+3.  **Estereotipos o discriminación.** Caracterizar la personalidad o el comportamiento de alguien basándose en identidades o características inmutables.
+4.  **Sexualización.** Comportarse de una manera que generalmente se consideraría inapropiadamente íntima en el contexto o propósito de la comunidad.
+5.  **Violación de la confidencialidad.** Compartir información personal o privada de alguien o actuar en base a ella sin su permiso explícito.
+6.  **Poner en peligro.** Causar, alentar o amenazar con violencia u otro tipo de daño hacia cualquier persona o grupo.
+7.  Comportarse de otras formas que **amenacen el bienestar** de nuestra comunidad.
 
 ### Otras restricciones
 
-1. **Identidad engañosa.** Hacerse pasar por alguien más por cualquier razón, o pretender ser alguien más para evadir acciones para el cumplimiento de acuerdos.
-2. **No dar crédito a las fuentes.** No dar crédito de forma apropiada a las fuentes del contenido contribuido.
-3. **Materiales promocionales**. Compartir contenido de mercadeo o comercial de formas que no sigan las normas de la comunidad.
-4. **Comunicación irresponsable.** Fallar en la presentación responsable de contenido que incluya, enlace o describa cualquier otro comportamiento restringido.
+1.  **Suplantación de identidad.** Hacerse pasar por otra persona por cualquier motivo, o simular ser otra persona para evadir medidas de aplicación.
+2.  **Falta de atribución a las fuentes.** No dar crédito adecuado a las fuentes del contenido que aportas.
+3.  **Material promocional.** Compartir marketing u otro contenido comercial de una manera que esté fuera de las normas de la comunidad.
+4.  **Comunicación irresponsable.** No presentar de manera responsable contenido que incluya, enlace o describa cualquiera de los otros comportamientos restringidos.
 
+## Cómo reportar un problema
 
-## Reportar un problema
+Pueden surgir tensiones entre integrantes de la comunidad incluso cuando intentan colaborar de la mejor manera. No todo conflicto representa una violación del código de conducta, y este Código refuerza comportamientos y normas que pueden ayudar a evitar conflictos y minimizar el daño.
 
-Las tensiones pueden ocurrir entre personas integrantes de la comunidad, incluso cuando están haciendo lo mejor posible para colaborar. No todo conflicto representa una violación al código de conducta, y este Código de Conducta refuerza comportamientos y normas que pueden ayudar a evitar conflictos y minimizar el daño.
+Cuando ocurra un incidente, es importante reportarlo con prontitud. Para reportar una posible violación, **[NOTA: Describe aquí el método para enviar reportes.]**
 
-Cuando un incidente ocurre, es importante reportarlo pronto. Para reportar una posible violación, **[NOTA: describa la forma de reportar aquí.]**
+El equipo de moderación de la comunidad toma en serio los reportes de violaciones y hará todo lo posible por responder de manera oportuna. Investigará todos los reportes, revisando mensajes, registros y grabaciones, o entrevistando a testigos y otros participantes. El equipo de moderación mantendrá la investigación y las acciones de aplicación tan transparentes como sea posible, priorizando siempre la seguridad y la confidencialidad. Para honrar estos valores, las medidas de aplicación se llevan a cabo en privado con las partes involucradas, aunque comunicar la resolución a toda la comunidad puede ser parte de un acuerdo mutuo.
 
-El equipo de Moderadores de la Comunidad toma los reportes de violaciones con seriedad y hará todo lo posible por responder a tiempo. Investigará todos los reportes de violaciones al código de conducta, revisando mensajes, bitácoras y grabaciones, o entrevistando personas testigas y otres participantes. El equipo de Moderadores de la Comunidad mantendrá la investigación y las acciones de cumplimento tan transparentes como sea posible, priorizando la seguridad y confidencialidad. Para honrar estos valores, las acciones de cumplimiento se llevarán a cabo en privado con las partes involucradas, y la comunicación hacia toda la comunidad puede ser algo de lo que se acuerde mutuamente al llegar a una resolución.
+## Cómo abordar y reparar el daño
 
+**[NOTA: Las medidas de aplicación y reparación que se describen a continuación son sugerencias basadas en buenas prácticas. Si tu comunidad tiene un proceso de aplicación propio, asegúrate de editar esta sección para describir tus políticas.]**
 
-## Atender y reparar el daño
+Si una investigación por parte del equipo de moderación determina que este Código de Conducta ha sido violado, se puede utilizar la siguiente guía de aplicación para determinar la mejor manera de reparar el daño, basándose en el impacto del incidente en las personas involucradas y en la comunidad en su conjunto. Dependiendo de la gravedad de la violación, se pueden omitir los niveles inferiores de la guía.
 
-**[NOTA: Los remedios y reparaciones señalados abajo son sugerencias basadas en buenas prácticas en la aplicación de códigos de conducta. Si su comunidad ha establecido su propio proceso de aplicación, asegúrese de editar esta sección para describir sus propias políticas.]**
+1) **Advertencia**
+    *   **Evento**: Una violación que involucra un solo incidente o una serie de incidentes.
+    *   **Consecuencia**: Una advertencia privada por escrito por parte del equipo de moderación.
+    *   **Reparación**: Algunos ejemplos de reparación incluyen una disculpa privada por escrito, el reconocimiento de la responsabilidad y la búsqueda de aclaraciones sobre las expectativas.
 
-Si una investigación del equipo de Moderadores de la Comunidad encuentra que este Código de Conducta ha sido violado, la siguiente escala de cumplimiento puede ser usada para determinar la mejor forma de repara el daño, con base en el impacto del incidente hacia las personas involucradas y hacia toda la comunidad. Dependiendo de la severidad de la violación, los peldaños más bajos de la escala se pueden saltar.
+2) **Restricción temporal de actividades**
+    *   **Evento**: La reincidencia en una violación que previamente resultó en una advertencia, o la primera incidencia de una violación más grave.
+    *   **Consecuencia**: Una advertencia privada por escrito con un período de reflexión de duración limitada, diseñado para subrayar la gravedad de la situación y dar tiempo a los miembros de la comunidad implicados para procesar el incidente. El período puede limitarse a canales de comunicación específicos o a interacciones con miembros particulares de la comunidad.
+    *   **Reparación**: Algunos ejemplos de reparación pueden incluir ofrecer una disculpa, usar el período de reflexión para pensar en las propias acciones y su impacto, y ser considerado al reincorporarse a los espacios comunitarios una vez finalizado el período.
 
-1) Advertencia
-   1) Evento: Una violación que involucra un único incidente o una serie de incidentes.
-   2) Consecuencia: Una advertencia privada por escrito de parte del equipo de Moderadores de la Comunidad.
-   3) Reparación: Ejemplos de reparación incluyen una disculpa privada por escrito, aceptación de responsabilidad y buscar clarificación de las expectativas.
-2) Actividades limitadas temporalmente
-   1) Evento: Un incidente repetido de una violación que antes resultó en una advertencia, o la primera incidencia de una violación más seria.
-   2) Consecuencia: Una advertencia privada con un periodo limitado de calma, diseñado para subrayar lo serio de la situación y dar a las integrantes de la comunidad involucradas tiempo para procesar el incidente. El periodo de calma puede ser limitado a canales de comunicación particulares o interacciones con integrantes de la comunidad particulares.
-   3) Reparación: Ejemplos de reparación pueden incluir dar una disculpa, usar el periodo de calma para reflexionar sobre las acciones y el impacto, y ser consciente al reingresar a los espacios de la comunidad cuando se acabe este periodo.
-3) Suspensión temporal
-   1) Evento: Un patrón de violaciones repetidas a las que el equipo de Moderadores de la Comunidad ha intentado atender con advertencias, o una única violación seria.
-   2) Consecuencia: Una advertencia privada escrita con las condiciones de regreso después de la suspensión. En general, las suspensiones temporales le dan a la persona suspendida tiempo para reflexionar sobre su comportamiento y posibles acciones correctivas.
-   3) Reparación: Ejemplos de reparación incluyen respetar el espíritu de la suspensión, aceptar las condiciones especificadas para el regreso, ser conscientes de cómo reintegrarse con la comunidad cuando la suspensión sea levantada.
-4) Prohibición permanente
-   1) Evento: Un patrón de repetidas violaciones al código de conducta que otros pasos de la escala no han podido resolver, o una violación tan seria que el equipo de Moderadores de la Comunidad determina que no hay forma de mantener la comunidad segura con esta persona como integrante.
-   2) Consecuencia: Prohibido el acceso a todos los espacios, herramientas y canales de comunicación de la comunidad. En general, la prohibición permanente debería usarse rara vez, debería tener un fuerte razonamiento detrás, y debería recurrirse a esta sólo si el trabajo con otras formas de remediación no cambió el comportamiento.
-   3) Reparación: No es posible reparar los casos de esta severidad.
+3) **Suspensión temporal**
+    *   **Evento**: Un patrón de violaciones repetidas que el equipo de moderación ha intentado resolver con advertencias, o una única violación grave.
+    *   **Consecuencia**: Una advertencia privada por escrito con condiciones para el reingreso tras la suspensión. En general, las suspensiones temporales dan a la persona suspendida tiempo para reflexionar sobre su comportamiento y posibles acciones correctivas.
+    *   **Reparación**: Algunos ejemplos de reparación incluyen respetar el espíritu de la suspensión, cumplir las condiciones especificadas para el reingreso y ser consciente sobre cómo reintegrarse a la comunidad cuando se levante la suspensión.
 
-Esta escala de cumplimiento pretende ser una guía. No limita la capacidad de les Responsables de la Comunidad de usar su discreción y juicio al mantener los mejores intereses de nuestra comunidad.
+4) **Suspensión definitiva**
+    *   **Evento**: Un patrón de violaciones repetidas del código de conducta que otros pasos de la guía no han logrado resolver, o una violación tan grave que el equipo de moderación determina que no hay manera de mantener la seguridad de la comunidad con esta persona como miembro.
+    *   **Consecuencia**: Se retira el acceso a todos los espacios, herramientas y canales de comunicación de la comunidad. En general, las suspensiones definitivas deben usarse raramente, tener un razonamiento sólido detrás y recurrir a ellas solo si el trabajo con otras medidas no ha logrado cambiar el comportamiento.
+    *   **Reparación**: No hay reparación posible en casos de esta gravedad.
 
+Esta guía de aplicación pretende ser una orientación. No limita la capacidad del equipo de moderación de la comunidad para usar su discreción y juicio, siempre en el mejor interés de nuestra comunidad.
 
 ## Alcance
 
-Este Código de Conducta aplica dentro de todos los espacios comunitarios, y también aplica cuando una persona está representando a la comunidad de forma oficial en público o en otros espacios. Ejemplos de representación de nuestra comunidad incluyen usar una dirección de correo oficial, publicar en una cuenta oficial de redes sociales, o actuar como una representativa designada en un evento virtual o presencial.
-
+Este Código de Conducta se aplica dentro de todos los espacios de la comunidad, y también se aplica cuando una persona representa oficialmente a la comunidad en espacios públicos o de otro tipo. Ejemplos de representación de nuestra comunidad incluyen el uso de una dirección de correo electrónico oficial, la publicación a través de una cuenta oficial de redes sociales o la actuación como representante designado en un evento en línea o presencial.
 
 ## Atribución
 
-Este Código de Conducta fue adaptado del Contributor Covenant, versión 3.0, disponible de forma permanente en [https://www.contributor-covenant.org/version/3/0/](https://www.contributor-covenant.org/version/3/0/).
+Este Código de Conducta es una adaptación del Contributor Covenant, versión 3.0, disponible permanentemente en [https://www.contributor-covenant.org/version/3/0/](https://www.contributor-covenant.org/version/3/0/).
 
-El Acuerdo de Contribuyentes es cuidado por la Organization for Ethical Source y está licenciado bajo CC BY-SA 4.0. Para ver una copia de esta licencia, puede visitar [https://creativecommons.org/licenses/by-sa/4.0/deed.es](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
+El Contributor Covenant es administrado por la Organization for Ethical Source y está licenciado bajo CC BY-SA 4.0. Para ver una copia de esta licencia, visita [https://creativecommons.org/licenses/by-sa/4.0/deed.es](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
 
-Para respuestas a preguntas frecuentes acerca del Acuerdo de Colaboradores, vea [https://www.contributor-covenant.org/faq](https://www.contributor-covenant.org/faq). Las traducciones están en [https://www.contributor-covenant.org/translations](https://www.contributor-covenant.org/translations). Recursos adicionales para el cumplimento y guías de comunidad se pueden encontrar en [https://www.contributor-covenant.org/resources](https://www.contributor-covenant.org/resources). La escala de cumplimiento está inspirada por el trabajo del [equipo de código de conducta de Mozilla](https://github.com/mozilla/inclusion).
+Para obtener respuestas a preguntas comunes sobre el Contributor Covenant, consulta las Preguntas Frecuentes (FAQ) en [https://www.contributor-covenant.org/faq](https://www.contributor-covenant.org/faq). Hay traducciones disponibles en [https://www.contributor-covenant.org/translations](https://www.contributor-covenant.org/translations). Se pueden encontrar recursos adicionales sobre aplicación y guías comunitarias en [https://www.contributor-covenant.org/resources](https://www.contributor-covenant.org/resources). La guía de aplicación se inspiró en el trabajo del [equipo del código de conducta de Mozilla](https://github.com/mozilla/inclusion).
